@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es-MX">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Panel de gestión · Demo</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div><span class="eyebrow">PORTAFOLIO · DEMOSTRACIÓN</span><h1>Panel de gestión</h1><p>Ventas, inventario y contribución estimada con datos ficticios.</p></div><button id="reset" type="button">Restablecer demo</button></header>
+<main>
+<section aria-label="Indicadores" class="metrics" id="metrics"></section>
+<div class="columns">
+<section class="panel"><h2>Registrar pedido</h2><form id="order"><label>Producto<select name="product" required id="product"></select></label><label>Unidades<input type="number" name="qty" min="1" max="100000" required value="1"></label><label>Comisión (%)<input type="number" name="rate" min="0" max="100" required value="15"></label><button class="primary">Guardar pedido</button></form><p id="message" role="status" aria-live="polite"></p></section>
+<section class="panel"><h2>Inventario</h2><p>Modifica existencias y revisa alertas de mínimos.</p><div class="table-wrap"><table><thead><tr><th>Producto</th><th>Existencias</th><th>Estado</th></tr></thead><tbody id="inventory"></tbody></table></div></section>
+</div>
+<section class="panel"><h2>Pedidos registrados</h2><div class="table-wrap"><table><thead><tr><th>Producto</th><th>Unidades</th><th>Venta</th><th>Comisión</th><th>Costo directo</th><th>Contribución</th></tr></thead><tbody id="orders"></tbody></table></div></section>
+<footer>La contribución estimada descuenta comisión y costo directo; no representa utilidad neta. No hay integración con sistemas reales ni persistencia de datos en servidores.</footer>
+</main><script type="module" src="src/app.mjs"></script>
+</body></html>
