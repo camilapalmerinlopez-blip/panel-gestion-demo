@@ -2,6 +2,8 @@
 
 Demostración pública, con datos sintéticos, inspirada en el proyecto de gestión empresarial de Dulce Fuga. **No es una copia del entorno privado** ni está conectada a Odoo, proveedores o plataformas de entrega.
 
+[Abrir demo en GitHub Pages](https://camilapalmerinlopez-blip.github.io/panel-gestion-demo/)
+
 ## Qué demuestra
 
 - Panel de indicadores y lista de pedidos.
